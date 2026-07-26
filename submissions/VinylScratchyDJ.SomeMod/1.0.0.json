@@ -1,0 +1,15 @@
+{
+  "manifest_version": 1,
+  "id": "VinylScratchyDJ.SomeMod",
+  "name": "Some Mod",
+  "version": "1.0.0",
+  "author": "VinylScratchyDJ",
+  "description": "Test submission that also edits another file, to trip the single-file gate.",
+  "client_side": true,
+  "server_side": false,
+  "dependencies": {},
+  "library_dependencies": [],
+  "download_url": "https://github.com/VinylScratchyDJ/SomeMod/releases/download/v1.0.0/SomeMod.dll",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "filename": "SomeMod.dll"
+}

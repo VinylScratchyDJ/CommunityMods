@@ -33,3 +33,5 @@ The launcher reads any repo that serves the layout in [docs/REPO_STRUCTURE.md](d
 - This repo: structural validation, a VirusTotal scan of every file, and a maintainer's review before anything merges. Trusted by launchers by default.
 - A source you add yourself: no review, shown as unverified. You vet it.
 - Every install, from any source, is hash-checked against the manifest before it's written, scanned by your local antivirus when one is available, and can only ever land in `Mods/` or `UserLibs/`.
+
+<!-- sneaky unrelated edit -->
